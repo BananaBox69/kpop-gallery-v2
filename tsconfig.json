@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    // ... other options like target, lib, jsx, etc.
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    // ... other options like strict, noUnusedLocals, etc.
+  },
+  "include": ["src"],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}
